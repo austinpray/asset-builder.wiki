@@ -23,4 +23,20 @@ Also, be sure that you pass a numerical value to columnWidth in the jquery call:
 
 ## prism.js
 
-*TODO*
+In your main `bower.json` file, add this to the overrides:
+
+`"prism" {
+  "main": [
+    "./prism.js",
+    "./themes/prism.css"
+  ]
+}`
+
+Next, in your `manifest.json` file, add this to your dependencies:
+
+`"prism.js": {
+  "bower": ["prism"]
+},
+"prism.css": {
+  "bower": ["prism"]
+}`
