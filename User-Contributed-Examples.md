@@ -32,6 +32,8 @@ In your main `bower.json` file, add this to the overrides:
   ]
 }`
 
+Note that `./themes/prism.css` will be whatever theme you'd like to use via the [default themes available listed here](http://prismjs.com/).
+
 Next, in your `manifest.json` file, add this to your dependencies:
 
 `"prism.js": {
