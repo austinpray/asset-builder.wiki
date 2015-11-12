@@ -42,3 +42,15 @@ Next, in your `manifest.json` file, add this to your dependencies:
 "prism.css": {
   "bower": ["prism"]
 }`
+
+## Waypoints.js
+
+Waypoints uses shortcuts for some of its cool features. After MUCH help from the Roots forum :-) here's the way to add the shortcuts into your main.js - this goes in your bower.json overrides (including whichever shortcuts you require):
+
+`"waypoints": {
+      "main": [
+        "./lib/jquery.waypoints.js",
+        "./lib/shortcuts/sticky.js",
+        "./lib/shortcuts/inview.js"
+      ]
+    }`
