@@ -54,3 +54,14 @@ Waypoints uses shortcuts for some of its cool features. After MUCH help from the
         "./lib/shortcuts/inview.js"
       ]
     }`
+
+
+## Flickity.js
+
+
+`"flickity": {
+    "main": [
+      "./dist/flickity.pkgd.js",
+      "./dist/flickity.min.css"
+    ]
+ }
