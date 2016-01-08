@@ -14,6 +14,19 @@ In your main bower.js file, add this into overrides:
       ]
     }`
 
+Place exclude in your manifest.json file to not load masonry dependencies twice:
+
+`"dependencies": {
+    "main.js": {
+      "files": [
+        "scripts/main.js"
+      ],
+      "main": true,
+      "exclude": {
+        "bower": ["outlayer", "doc-ready", "fizzy-ui-utils", "get-style-property", "get-size", "matches-selector", "eventEmitter", "eventie"]
+      }
+    },`
+
 Also, be sure that you pass a numerical value to columnWidth in the jquery call:
 
 `$('.grid').masonry({
