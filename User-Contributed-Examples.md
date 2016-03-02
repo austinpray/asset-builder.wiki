@@ -82,6 +82,7 @@ Waypoints uses shortcuts for some of its cool features. After MUCH help from the
 
 ## imagesLoaded
 
+In your main `bower.json` file, add this to the overrides:
 
 `"imagesloaded": {
    "main": [
