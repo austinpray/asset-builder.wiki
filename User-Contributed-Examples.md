@@ -78,3 +78,13 @@ Waypoints uses shortcuts for some of its cool features. After MUCH help from the
       "./dist/flickity.min.css"
     ]
  }
+
+
+## imagesLoaded
+
+
+`"imagesloaded": {
+   "main": [
+     "./imagesloaded.pkgd.js"
+   ]
+}
