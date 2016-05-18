@@ -105,3 +105,13 @@ In your main `bower.json` file, add this to the overrides:
   ]
 }
 ```
+
+## isotope
+
+In your main `bower.json` file, add this to the overrides:
+````json
+"isotope": {
+  "main": ["./dist/isotope.pkgd.min.js"],
+  "dependencies": {}
+}
+````
