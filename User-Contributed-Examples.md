@@ -115,3 +115,17 @@ In your main `bower.json` file, add this to the overrides:
   "dependencies": {}
 }
 ````
+
+## packery
+
+In your main `bower.json` file, add this to the overrides:
+````json
+"packery": {
+  "main": [
+    "js/rect.js",
+    "js/packer.js",
+    "js/item.js",
+    "js/packery.js"
+  ]
+}
+````
